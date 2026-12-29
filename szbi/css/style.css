@@ -177,7 +177,7 @@ footer.page-footer {
 }
 .section h3 { color: var(--primary-light); font-size: .95rem; margin: 16px 0 8px; }
 .section h4 { color: var(--muted); font-size: .88rem; margin: 12px 0 6px; font-weight: 700; }
-.section p { margin-bottom: 10px; font-size: .9rem; }
+.section p { margin-bottom: 10px; font-size: .9rem; text-align: justify; }
 .section ul, .section ol { margin: 8px 0 10px 20px; font-size: .9rem; }
 .section li { margin-bottom: 4px; }
 
@@ -292,7 +292,7 @@ tr:hover td { background: #dce8f5; }
 .callout.danger  { background: #fde8e8; border-left: 4px solid var(--accent); }
 .callout.success { background: #e8f7ef; border-left: 4px solid var(--success); }
 .callout .icon   { font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
-.callout strong  { display: block; margin-bottom: 3px; }
+.callout strong  { margin-bottom: 3px; }
 
 /* ---- Legend ---- */
 .legend {
